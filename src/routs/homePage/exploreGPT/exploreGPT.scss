@@ -1,0 +1,131 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+
+.ExploreGPTTools{
+    border-top: 1px solid gray;
+    padding: 80px 0;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .ExploreGPT-Title{
+            display: flex;
+            align-items: center;
+            padding: 0 0 44px 0;
+            justify-content: space-between;
+
+            div{
+
+                h2{
+                    @include heading-2-40;
+
+                    .before{
+                        position: absolute;
+                        width: 135px;
+                        height: 11px;
+                        border-radius: 8px;
+                        background-color: #322f87;
+                        left: 0;
+                        bottom: 5px;
+                        z-index: -9;
+                    }
+                }
+
+                p{
+                    @include text-16;
+                }
+            }
+        }
+
+        .ExploreGPT-Grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 29px;
+
+            .ExploreGPT-CardBox{
+                background: var(--color-border);
+                width: 100%;
+                min-height: 160px;
+                border-radius: 12px;
+                padding: 18px 15px 15px 15px;
+                cursor: pointer;
+
+                .ExploreGPT-CardBoxGrid{
+                    display: grid;
+                    grid-template-columns: 74px 1fr;
+                    gap: 14px;
+                    height: 100%;
+
+                    .ExploreGPT-CardImg{
+                        width: 100%;
+                        height: 74px;
+
+                        img{
+                            border-radius: 18px;
+                            width: 100%;
+                            height: 100%;
+                            display: block;
+                            object-fit: cover;
+                        }
+                    }
+                    .ExploeGPT-cardDetails{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+
+                        div{
+
+                            div{
+
+                                h3{
+                                    @include heading-GPT-3;
+                                }
+                                span{
+                                    @include span-16;
+                                    line-height: 22px;
+                                    color:var(--span-font-color);
+                                    text-transform: capitalize
+                                }
+                            }
+
+                            p{
+                                @include font-size-13;
+                            }
+                        }
+                        .ExploreGPT-CardBottomDetail{
+                            display: flex;
+                            padding: 8px 0 0 0;
+                            align-items: center;
+                            justify-content: space-between;
+
+                            span{
+                                @include span-text-14;
+                            }
+
+                            .ExploreGPT-StraAlign{
+                                display: flex;
+                                align-items: center;
+                                gap: 5px;
+
+                                img{
+                                    max-width: 16px;
+                                    max-height: 16px;
+                                }
+                                span{
+                                    font-family: "Mulish", sans-serif;
+                                    font-size: 14px;
+                                    line-height: 21px;
+                                    color: var(--text-white);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,295 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+
+h1,h2,h3,h4,h5,h6,p{
+    padding: 0px;
+    margin: 0px;
+}
+
+.HeroBanner {
+    padding-bottom: 60px;
+
+    .container-sm {
+        max-width: 1200px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .HeroBanner-Relative {
+            position: relative;
+            padding: 100px 0 80px 0;
+            min-height: 540px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            .HeroBanner-first {
+                position: absolute;
+                top: 40px;
+                left: 40px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-first:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            .HeroBanner-firstRight {
+                position: absolute;
+                top: 40px;
+                right: 40px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-firstRight:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            .HeroBanner-second {
+                position: absolute;
+                top: 47%;
+                left: -10px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-second:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            .HeroBanner-secondRight {
+                position: absolute;
+                top: 47%;
+                right: -10px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-secondRight:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            .HeroBanner-three {
+                position: absolute;
+                bottom: 0;
+                left: 60px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-three:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            .HeroBanner-threeRight {
+                position: absolute;
+                bottom: 0;
+                right: 60px;
+                animation: herobanner-1 3s infinite;
+
+                img {
+                    max-width: 98px;
+                    max-height: 121px;
+                    margin: 0 auto
+                }
+
+                span {
+                    @include span-text-18;
+                }
+            }
+            .HeroBanner-threeRight:hover{
+                cursor: pointer;
+                transition: .4s ease-in-out;
+                transform: scale(1.08);
+                animation: none;
+            }
+
+            h1 {
+                @include heading-1-58;
+            }
+
+            .HeroBanner-dataAlign {
+                margin: 10px auto 20px auto;
+                text-align: center;
+                font-family: "Mulish", sans-serif;
+                max-width: 553px;
+
+                span {
+                    @include span-18;
+                }
+            }
+
+            .HeroBanner-searchbar {
+                position: relative;
+                border-radius: 18px;
+                border: 1px solid var(--border-color);
+                background: var(--background-color);
+                padding: 10px;
+                width: 100%;
+                max-width: 610px;
+
+                .HeroBanner-robotIcon {
+                    position: absolute;
+                    left: -95px;
+                    top: -27px;
+                    z-index: -1;
+
+                    img {
+                        width: 172px;
+                        height: 170px;
+                        object-fit: contain;
+                    }
+                }
+
+                textarea {
+                    width: 100%;
+                    background-color: transparent;
+                    font-size: 16px;
+                    font-family: "Mulish", sans-serif;
+                    font-weight: 700;
+                    font-style: normal;
+                    line-height: 24px;
+                    border: none;
+                    // field-sizing: content;
+                    resize: none;
+                    height: 80px;
+                    outline: none;
+                }
+
+                textarea:focus {
+                    color: var(--text-white);
+                }
+
+                .HeroBanner-Rightbtn {
+                    display: flex;
+                    justify-content: flex-end;
+                    background: transparent;
+
+                    button {
+                        width: 35px;
+                        height: 35px;
+                        background-color: var(--primary);
+                        color: var(--text-white);
+                        border: none;
+                        display: flex;
+                        justify-content: center;
+                        border-radius: 50%;
+                        align-items: center;
+                        gap: 8px;
+
+                        img {}
+                    }
+                }
+            }
+
+            .HeroBanner-twobtn {
+                max-width: 480px;
+                display: flex;
+                margin: 0 auto;
+                justify-content: center;
+                gap: 20px;
+                padding: 23px 0;
+
+                .browser-tools {
+
+                    button {
+                        cursor: pointer;
+                        background: transparent;
+                        font-size: 16px;
+                        font-family: "Mulish", sans-serif;
+                        font-style: normal;
+                        line-height: normal;
+                        border: none;
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        color: var(--text-white);
+                        text-transform: capitalize;
+                        padding: 10px;
+
+                        img {
+                            max-width: 11px;
+                            max-height: 11px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@keyframes herobanner-1{
+    0%{
+        transform: scale(0.95);
+    }
+    20%{
+        transform: scale(1);
+    }
+    40%{
+        transform: scale(1.05);
+    }
+    60%{
+        transform: scale(1.1);
+    }
+    80%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(.95);
+    }
+}

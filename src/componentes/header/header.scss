@@ -1,0 +1,121 @@
+@use "../../sass/main.scss" as *;
+@use "../../sass/theme/theme.scss" as *;
+@use "../../sass/typography/typography.scss" as *;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    // background-color: #ffffff3f;
+    background-color: #000;
+
+    .container {
+        margin: 0 auto;
+        max-width: 1300px;
+        padding: 0 20px;
+
+        .navBar-Header-Alignment {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 85px;
+
+            .navBar-LeftContent {
+                display: flex;
+                align-items: center;
+                gap: 35px;
+                min-height: 43px;
+
+                .navBar-logo {
+                    width: 182px;
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        color: transparent;
+                    }
+                }
+
+                .navBar-logo-content {
+                    display: flex;
+                    align-items: center;
+                    gap: 30px;
+
+                    p{
+                        position: relative;
+                        color: var(--text-white);
+                        @include text-font-16;
+                    }
+                    p:hover{
+                        transition: .3s ease-in-out;
+
+                        .after{
+                            position: absolute;
+                            bottom: -6px;
+                            left: 0;
+                            right: 0;
+                            margin: 0 auto;
+                            color: transparent;
+                            background: var(--primary);
+                            height: 2px;
+                            transition: .4s ease-in-out;
+                        }
+                    }
+                }
+            }
+
+            .navBar-RightContent {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                min-height: 38px;
+
+                .navBar-SearchIcon {
+                    height: 22px;
+                    width: 22px;
+                    cursor: pointer;
+
+                    img {
+                        max-width: 100%;
+                    }
+                }
+
+                .navBar-ButtonAlignment {
+
+                    button {
+                        background-color: var(--btn-color-1);
+                        color: var(--text-white);
+                        border: 1px solid var(--btn-color-1);
+                        width: 100%;
+                        padding: 8px 20px;
+                        border-radius: 20px;
+                        cursor: pointer;
+                        transition: .3s ease-in-out;
+                        font-size: 16px;
+                        font-family: "Mulish", sans-serif;
+                        font-style: normal;
+                        line-height: 24px;
+                    }
+
+                    button:hover {
+                        transition: .3s ease-in-out;
+                        background-color: transparent;
+                        color: var(--btn-color-1);
+                    }
+                }
+            }
+        }
+    }
+}

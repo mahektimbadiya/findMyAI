@@ -1,0 +1,128 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass//typography/typography.scss" as *;
+
+
+.FeaturedAiAgent{
+    border-top: 1px solid gray;
+    padding: 80px 0;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .FeatuerdAi-TitleAlignment{
+            display: flex;
+            align-items: center;
+            padding: 0 0 44px 0;
+            justify-content: space-between;
+
+            .FeatuerdAi-Title{
+
+                h2{
+                    @include heading-2-40;
+
+                    .before{
+                        position: absolute;
+                        width: 135px;
+                        height: 11px;
+                        border-radius: 8px;
+                        background-color: #322f87;
+                        left: 0;
+                        bottom: 5px;
+                        z-index: -9;
+                    }
+                }
+
+                p{
+                    @include text-16;
+                }
+            }
+
+            .FeatuerdAi-Categories-webView{
+                
+                .FeatuerdAi-webView-Alignment{
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    cursor: pointer;
+
+                    p{
+                        display: flex;
+                        @include span-16;
+                    }
+
+                    span{
+                        @include span-16;
+                    }
+                }
+                .FeatuerdAi-webView-Alignment:hover{
+                    span{
+                        img{
+                            transform: translateX(8px);
+                            transition: .3s ease-in-out;
+                        }
+                    }
+                }
+            }
+        }
+
+        .FeatuerdAi-Grid{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+
+            .FeatuerdAi-GridItems{
+                border-radius: 18px;
+                border: 1px solid var(--border-color);
+                background: var(--background-color);
+                padding: 10px;
+                transition: border .3s ease-in-out;
+
+                .FeatuerdAi-CardImage{
+
+                    img{
+                        height: 144px;
+                        width: 100%;
+                        display: block;
+                        border-radius: 12px;
+                        object-fit: cover;
+                    }
+                }
+
+                .FeatuerdAi-CardDetail{
+                    padding: 17px 0 0 0;
+
+                    .FeatuerdAi-DetailGrid{
+                        display: grid;
+                        grid-template-columns: 37px 1fr;
+                        gap: 8px;
+                        padding: 0 0 12px;
+
+                        img{
+                            display: block;
+                            width: 37px;
+                            height: 37px;
+                            border-radius: 50%;
+                            object-fit: cover;
+                        }
+                        div{
+
+                            h3{
+                                @include span-16;
+                            }
+                            p{
+                                @include text-font-12;
+                            }
+                        }
+                    }
+                }
+            }
+            .FeatuerdAi-GridItems:hover{
+                transition: border .3s ease-in-out;
+                border: 1px solid var(--primary);
+            }
+        }
+    }
+}

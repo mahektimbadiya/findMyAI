@@ -1,0 +1,178 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+
+.Blogs-Alignment{
+    padding: 60px 0;
+    border-top: 1px solid gray;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .Blog-HeaderAlignment{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 0 44px 0;
+
+            .Blog-Title{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                div{
+
+                    h2{
+                        @include heading-2-40;
+
+                        .before{
+                            position: absolute;
+                            width: 100%;
+                            height: 11px;
+                            border-radius: 8px;
+                            background-color: #322f87;
+                            left: 0;
+                            bottom: 5px;
+                            z-index: -9;
+                        }
+                    }
+                    p{
+                        @include text-16;
+                    }
+                }
+            }
+
+            .Blog-ViewAll{
+
+                .Blog-ViewAllAlign{
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    cursor: pointer;
+
+                    p{
+                        display: flex;
+                        @include span-16;
+                    }
+                    span{
+                        @include span-16;
+                    }
+                }
+                .Blog-ViewAllAlign:hover{
+                    span{
+                        img{
+                            transform: translateX(8px);
+                            transition: .3s ease-in-out;
+                        }
+                    }
+                }
+            }
+        }
+
+        .Blog-Grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 29px;
+
+            .BlogCard-Section{
+                cursor: pointer;
+                margin-top: 20px;
+
+                .BlogCard-ImgAlignment{
+                    width: 100%;
+                    height: 225px;
+                    border-radius: 12px;
+
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                        object-fit: cover;
+                        border-radius: 12px;
+                    }
+                }
+
+                .BlogCard-BottomAlignment{
+                    padding: 12px 0 0 0;
+
+                    .BlogCard-BottomTopAlignment{
+                        display: flex;
+                        align-items: center;
+                        gap: 15px;
+
+                        .BlogCard-BottomLeftAlignment{
+                            padding: 3px 17px;
+                            background: var(--bg-color);
+                            border-radius: 16px;
+
+                            span{
+                                @include span-14;
+                            }
+                        }
+                        .BlogCard-Datealignment{
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+
+                            span{
+                                @include span-14;
+                            }
+                        }
+                    }
+                    h3{
+                        @include heading-3-18;
+                    }
+                }
+
+                .BlogCard-ProfileDetails{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 12px 0 0 0;
+
+                    .ProfileDetails-left{
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+
+                        .ProfilePhoto{
+                            width: 30px;
+                            height: 30px;
+                            min-width: 30px;
+                            border-radius: 50%;
+                            max-width: 30px;
+
+                            img{
+                                width: 100%;
+                                height: 100%;
+                                display: block;
+                                border-radius: 50%;
+                                object-fit: cover;
+                            }
+                        }
+
+                        .ProfileName{
+
+                            p{
+                                @include text-13;
+                            }
+                        }
+                    }
+
+                    .ProfileDetail-right{
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                        
+                        p{
+                            @include text-12;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

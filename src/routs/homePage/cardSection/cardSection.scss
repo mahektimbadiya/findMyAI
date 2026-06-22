@@ -1,0 +1,114 @@
+@use "../../../sass//main.scss" as *;
+@use "../../../sass//theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    padding: 0px;
+    margin: 0px;
+}
+
+.cardSection-Alignment {
+    padding: 60px 0;
+    min-height: 728px;
+    border-top: 1px solid gray;
+
+    .container {
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .cardSection-Grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 29px;
+
+            .cardSection-GridItem {
+
+                div {
+
+                    .cardSection-cardDesign {
+                        border-radius: 18px;
+                        border: 1px solid var(--border-color);
+                        background-color: var(--background-color);
+                        padding: 10px;
+                        margin: 0 0 30px 0;
+                        min-height: 219px;
+
+                        .cardDesign-Img {
+                            cursor: pointer;
+                            position: relative;
+                            width: 100%;
+                            height: 144px;
+
+                            .cardDesign-ImgAlignment {
+                                display: block;
+                                border-radius: 18px;
+                                height: 144px;
+                                object-fit: cover;
+                                object-position: center;
+                                width: 100%;
+
+                                img {
+                                    width: 100%;
+                                    height: 100%;
+                                    border-radius: 14px;
+                                }
+                            }
+                        }
+
+                        .cardDesign-Detail {
+                            cursor: pointer;
+                            padding: 14px 0 0 0;
+                            display: grid;
+                            grid-template-columns: 37px 1fr;
+                            gap: 8px;
+
+                            .cardDesign-IconAlignment {
+                                height: 40px;
+                                width: 40px;
+
+                                img {
+                                    width: 100%;
+                                    background-color: var(--text-white);
+                                    height: 100%;
+                                    border-radius: 50%;
+                                    display: block;
+                                }
+                            }
+
+                            .cardDesign-content {
+
+                                .cardDesign-text {
+                                    display: flex;
+
+                                    p {
+                                        @include text-16;
+                                    }
+                                }
+
+                                span {
+                                    @include span-text-12;
+                                }
+                            }
+                        }
+                    }
+
+                    .cardSection-cardDesign:hover{
+                        transition: .3s ease-in-out;
+                        transform: translateY(-10px);
+                    }
+                }
+            }
+
+            .odd {
+                margin-top: 96px;
+            }
+        }
+    }
+}

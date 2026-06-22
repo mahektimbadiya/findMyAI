@@ -1,0 +1,84 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+.askQuestion{
+    padding:  80px 0;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .askQuestion-title{
+            padding: 0 0 44px 0;
+
+            h2{
+                font-size: 40px;
+                font-style: normal;
+                line-height: normal;
+                color: var(--text-white);
+                position: relative;
+                text-align: center;
+                font-family: "Paytone One", sans-serif;
+                font-weight: 400;
+
+                .before{
+                    position: absolute;
+                    width: 135px;
+                    height: 11px;
+                    border-radius: 8px;
+                    background-color: #322f87;
+                    left: 46%;
+                    bottom: 5px;
+                    z-index: -9;
+                }
+            }
+        }
+
+        .askQuestion-BoxAlignment{
+            max-width: 850px;
+            margin: 0 auto;
+
+            .askQuestion-minBox{
+                border: 1px solid var(--border-color);
+                border-radius: 8px;
+                margin: 0 0 32px 0;
+
+                .askQuestion-Header{
+                    display: grid;
+                    grid-template-columns: 1fr 70px;
+                    gap: 10px;
+
+                    .askQuestion-Text{
+                        display: grid;
+                        grid-template-columns: 22px 1fr;
+                        gap: 20px;
+                        padding: 23px 25px;
+
+                        p{
+                            @include font-18;
+                        }
+                    }
+                    .askQuestion-icon{
+                        width: 70px;
+                        height: 100%;
+                        border-radius: 0 8px 8px 0;
+                        background-color: var(--color-border);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        cursor: pointer;
+
+                        div{
+
+                            img{
+                                max-width: 22px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

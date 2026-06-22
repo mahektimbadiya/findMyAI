@@ -1,0 +1,143 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+.AiAgent-Categories{
+    border-top: 1px solid gray;
+    padding: 60px 0;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .AiAgent-Categories-titleAlignment{
+            display: flex;
+            align-items: center;
+            padding: 0 0 44px 0;
+            justify-content: space-between;
+
+            .AiAgent-title{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                div{
+
+                    h2{
+                        @include heading-2-40;
+
+                        .before{
+                            position: absolute;
+                            width: 135px;
+                            height: 11px;
+                            border-radius: 8px;
+                            background-color: #322f87;
+                            left: 0;
+                            bottom: 5px;
+                            z-index: -9;
+                        }
+                    }
+                    p{
+                        @include text-16;
+                    }
+                }
+            }
+
+            .AiAgent-Categories-webView{
+
+                .AiAgent-webView-Alignment{
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    cursor: pointer;
+
+                    p{
+                        display: flex;
+                        @include span-16;
+                    }
+
+                    div{
+                        span{
+                            @include span-16;
+                        }
+                    }
+                }
+                .AiAgent-webView-Alignment:hover{
+                    span{
+                        img{
+                            transform: translateX(8px);
+                            transition: .3s ease-in-out;
+                        }
+                    }
+                }
+            }
+        }
+
+        div{
+
+            .AiAgent-Grid{
+                display: grid;
+                gap: 24px;
+                grid-template-columns: repeat(4, 1fr);
+
+                .AiAgent-GridItem{
+                    width: 100%;
+                    background: var(--background-color);
+                    height: 188px;
+                    border-radius: 18px;
+                    position: relative;
+                    overflow: hidden;
+                    padding: 25px 10px 25px 12px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-end;
+                    gap: 10px;
+                    cursor: pointer;
+                    transition: border .4s ease-in-out;
+                    border: 1px solid transparent;
+
+                    .AiAgent-topBoxIcon{
+                        width: 100px;
+                        height: 100px;
+                        position: absolute;
+                        top: -10px;
+                        right: -10px;
+                        border-radius: 50%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        .AiAgent-topBoxIcon-Alignment{
+                            position: absolute;
+                            top: 0;
+                            right: 0;
+                            width: 90px;
+                            height: 90px;
+                            border-radius: 50%;
+                            background-color: var(--border-color);
+                        }
+                    }
+
+                    h3{
+                        @include heading-3-22;
+                    }
+                }
+
+                .AiAgent-GridItem:hover{
+                    transition: border .4s ease-in-out;
+                    border: 1px solid var(--primary);
+                    transform: translateY(-10px);
+
+                    .AiAgent-topBoxIcon{
+
+                        .AiAgent-topBoxIcon-Alignment{
+                            transition: border .4s ease-in-out;
+                            background: var(--primary);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

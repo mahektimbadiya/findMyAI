@@ -1,0 +1,125 @@
+@use "../../../sass/main.scss" as *;
+@use "../../../sass/theme/theme.scss" as *;
+@use "../../../sass/typography/typography.scss" as *;
+
+
+.AiCategories{
+    padding: 80px 0;
+    border-top: 1px solid gray;
+
+    .container{
+        max-width: 1300px;
+        padding: 0 20px;
+        margin: 0 auto;
+
+        .AiCategories-TitleAlign{
+            display: flex;
+            align-items: center;
+            padding: 0 0 44px 0;
+            justify-content: space-between;
+
+            .AiCategories-Title{
+
+                h2{
+                    @include heading-2-40;
+
+                    .before{
+                        position: absolute;
+                        width: 135px;
+                        height: 11px;
+                        border-radius: 8px;
+                        background-color: #322f87;
+                        left: 0;
+                        bottom: 5px;
+                        z-index: -9;
+                    }
+                }
+                p{
+                    @include text-16;
+                }
+            }
+
+            .AiCategories-webView{
+
+                .AiCategories-webViewAlign{
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    cursor: pointer;
+
+                    p{
+                        display: flex;
+                        @include span-16;
+                    }
+
+                    div {
+                        span{
+                            @include span-16;
+                        }
+                    }
+                }
+                .AiCategories-webViewAlign:hover{
+                    span{
+                        img{
+                            transform: translateX(8px);
+                            transition: .3s ease-in-out;
+                        }
+                    }
+                }
+            }
+        }
+
+        .AiCategories-Grid{
+            display: grid;
+            gap: 24px;
+            grid-template-columns: repeat(4, 1fr);
+
+            .AiCategories-GridItems{
+                width: 100%;
+                background-color: var(--background-color);
+                height: 188px;
+                border-radius: 18px;
+                position: relative;
+                overflow: hidden;
+                padding: 25px 10px 25px 10px;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-end;
+                gap: 10px;
+                cursor: pointer;
+
+                .AiCategories-TopIconBox{
+                    width: 100px;
+                    height: 100px;
+                    position: absolute;
+                    top: -10px;
+                    right: -10px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    .AiCategories-IconAlign{
+                        width: 100px;
+                        height: 100px;
+                        position: absolute;
+                        top: -10px;
+                        right: -10px;
+                        border-radius: 50%;
+                    }
+                }
+
+                h3{
+                    @include heading-3-22;
+                }
+                p{
+                    @include font-12;
+                }
+            }
+            .AiCategories-GridItems:hover{
+                transition: .3s ease-in-out;
+                transform: scale(1.05);
+            }
+        }
+    }
+}

@@ -1,0 +1,202 @@
+@mixin text-font-16 {
+    display: block;
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal;
+    font-family: "Mulish", sans-serif;
+    cursor: pointer;
+    letter-spacing: .48px;
+    font-weight: 600;
+}
+
+@mixin span-text-18 {
+    display: block;
+    font-family: "Mulish", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal;
+    color: var(--span-font-color);
+    text-align: center;
+}
+
+@mixin heading-1-58 {
+    max-width: 721px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 58px;
+    font-style: normal;
+    line-height: 72px;
+    font-family: "Paytone One", sans-serif;
+    font-weight: 400;
+    color: var(--text-white);
+}
+
+@mixin span-18 {
+    font-size: 18px;
+    line-height: 26px;
+    font-family: "Mulish", sans-serif;
+    color: var(--span-font-color);
+    margin: 0;
+    text-align: center;
+}
+
+@mixin text-16 {
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    font-style: normal;
+    line-height: 24px;
+    color: var(--text-white);
+    padding: 0;
+    white-space: nowrap;
+    max-width: 200px;
+    overflow: hidden;
+    text-transform: capitalize;
+}
+
+@mixin span-text-12 {
+    display: block;
+    font-family: "Mulish", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    line-height: normal;
+    color: #ffffffcc;
+    letter-spacing: .6px;
+}
+
+@mixin heading-2-40 {
+    font-size: 40px;
+    font-style: normal;
+    line-height: normal;
+    color: var(--text-white);
+    position: relative;
+    display: inline-block;
+    font-family: "Paytone One", sans-serif;
+    font-weight: 400;
+}
+
+@mixin text-16 {
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    font-style: normal;
+    line-height: normal;
+    color: #c1c1c9;
+    padding: 8px 0 0 0;
+}
+
+@mixin span-16 {
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    font-style: normal;
+    line-height: normal;
+    color: var(--text-white);
+}
+
+@mixin heading-3-22 {
+    font-size: 22px;
+    font-family: "Paytone One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--agent-color);
+    line-height: 30px;
+}
+
+@mixin span-14 {
+    font-size: 14px;
+    font-family: "Mulish", sans-serif;
+    font-style: normal;
+    line-height: normal;
+    text-transform: capitalize;
+    color: var(--text-white);
+    display: block;
+}
+
+@mixin heading-3-18 {
+    font-size: 18px;
+    font-style: normal;
+    line-height: 22px;
+    color: var(--text-white);
+    padding: 12px 0 0;
+    font-family: "Mulish", sans-serif;
+    overflow: hidden;
+    height: 56px;
+}
+
+@mixin text-13 {
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 3%;
+    font-family: "Mulish", sans-serif;
+    color: var(--text-white);
+    margin: 0;
+    padding: 0;
+}
+
+@mixin text-12 {
+    font-size: 12px;
+    font-style: normal;
+    font-family: "Mulish", sans-serif;
+    line-height: 20px;
+    color: #ffffffcc;
+    cursor: pointer;
+}
+
+@mixin text-font-12 {
+    font-size: 12px;
+    line-height: 22px;
+    font-family: "Mulish", sans-serif;
+    color: var(--font-color);
+    overflow: hidden;
+}
+
+@mixin font-12 {
+    font-size: 12px;
+    line-height: 16px;
+    text-align: left;
+    color: #c1c1c9;
+    overflow: hidden;
+}
+
+@mixin font-18{
+    font-family: "Mulish", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: normal;
+    text-transform: capitalize;
+    color: var(--text-coor);
+}
+
+@mixin font-size-13{
+    font-size: 13px;
+    line-height: 22px;
+    font-family: "Mulish", sans-serif;
+    color: #92929e;
+    overflow: hidden;
+    max-width: 240px;
+    min-height: 44px;
+    margin: 5px 0 0 0;
+    padding: 8px 0 0 0;
+}
+
+@mixin heading-GPT-3{
+    font-size: 22px;
+    font-style: normal;
+    line-height: normal;
+    font-family: "Paytone One", sans-serif;
+    font-weight: 400;
+    color: var(--text-white);
+    padding: 0 0 4px 0;
+    overflow: hidden;
+    max-width: 240px;
+}
+
+@mixin span-text-14{
+    font-family: "Mulish", sans-serif;
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--text-white);
+    max-width: 226px;
+    overflow: hidden;
+    text-transform: lowercase;
+}
